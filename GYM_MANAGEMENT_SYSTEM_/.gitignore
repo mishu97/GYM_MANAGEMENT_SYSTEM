@@ -1,0 +1,13 @@
+# Personal and application data
+data/*
+!data/.gitkeep
+
+# Executable files
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# VS Code settings
+.vscode/
