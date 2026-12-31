@@ -147,3 +147,13 @@ the Admin account.
 **Project:** GYM Management System\
 **Language:** C++\
 **Project Type:** Console-based OOP and File Handling application
+
+
+## if not compile type in terminal 
+"dir"
+then type 
+"cd" 
+then copy the file and past cd <file name> 
+then "g++ -std=c++17 -Wall -Wextra -pedantic -Iinclude main.cpp src/*.cpp -o gym.exe"
+now 
+"./gym.exe"
